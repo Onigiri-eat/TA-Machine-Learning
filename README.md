@@ -35,8 +35,8 @@ Aplikasi terbuka di `http://localhost:8501`.
 - Dataset: Jakarta House Price Dataset (Kaggle), 10.000 data
 - Algoritma yang dibandingkan: Ridge Regression, Decision Tree, Random Forest, Gradient Boosting
 - Tuning: RandomizedSearchCV dengan cross-validation
-- Model terpilih: [isi nama model dari notebook]
-- Hasil uji: R² (skala log) [isi], median error [isi]%
+- Model terpilih: [Gradient Boosting]
+- Hasil uji: R² (skala log) 0,906, median error 16,6%
 
 ## Catatan
 Hasil prediksi hanya estimasi dari model machine learning, bukan penilaian resmi appraisal.
