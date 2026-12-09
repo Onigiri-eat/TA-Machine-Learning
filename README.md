@@ -42,4 +42,4 @@ Aplikasi terbuka di `http://localhost:8501`.
 Hasil prediksi hanya estimasi dari model machine learning, bukan penilaian resmi appraisal.
 
 ## Penulis
-[Nama], [NIM], [Mata Kuliah]
+[Muhammad Rusdy Muharram], [202343501418], [Machine Learning]
