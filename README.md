@@ -14,7 +14,7 @@ Aplikasi web (Streamlit) untuk memprediksi harga rumah di Jakarta berdasarkan lo
 ├── model.joblib           # Model hasil training dari Google Colab
 ├── requirements.txt       # Daftar library
 ├── jakarta_house.csv      # Dataset (sumber: Kaggle)
-└── notebook/              # Notebook training (preprocessing, tuning, evaluasi)
+└── train.py               # training tidak perlu dijalankan karena model sudah ada (preprocessing, tuning, evaluasi) atau kalo mau mengambil model kembali bisa akses https://colab.research.google.com/drive/1YsbxMgDGDeAh87fxBtT0SF88ok27GrwH?usp=sharing
 ```
 
 ## Cara Menjalankan
